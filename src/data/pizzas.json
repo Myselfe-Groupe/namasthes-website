@@ -10,8 +10,8 @@
   { "name": "Quatre Fromages", "ingredients": "Tomate, mozzarella, emmental, chèvre, tomme corrézienne, origan", "price": 11.9 },
   { "name": "Chèvre-Miel", "ingredients": "Crème fraîche, mozzarella, chèvre, miel, origan", "price": 11.9 },
   { "name": "Savoyarde", "ingredients": "Crème fraîche, mozzarella, reblochon, lardons, pommes de terre, oignons, origan", "price": 13.9 },
-  { "name": "La Maison", "ingredients": "Tomate, pommes de terre, gésiers, magret fumé", "price": 14.9 },
-  { "name": "Le Coup de cœur", "ingredients": "Tomate, pommes de terre, viande hachée, oignons, cheddar", "price": 12.9 },
+  { "name": "La Maison", "ingredients": "Tomate, mozzarella, pommes de terre, gésiers, magret fumé, tomme corrézienne, origan", "price": 14.9 },
+  { "name": "Le Coup de cœur", "ingredients": "Tomate, mozzarella, pommes de terre, viande hachée, oignons, cheddar, origan", "price": 12.9 },
   { "name": "Chori’love", "ingredients": "Tomate, mozzarella, chorizo, poivrons, oignons, origan", "price": 12.9 }
   ]
 }
