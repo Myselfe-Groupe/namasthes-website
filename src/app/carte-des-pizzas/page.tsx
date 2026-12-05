@@ -3,11 +3,11 @@ import Link from "next/link";
 import ContentContainer from "@/components/layout/ContentContainer";
 import PizzaMenu from "@/components/sections/PizzaMenu";
 import PizzaVisit from "@/components/sections/PizzaVisit";
-import { pizzas, pizzaDiameter } from "@/data/pizza-menu";
+import { pizzas, pizzaSizes } from "@/data/pizza-menu";
 
 export const metadata: Metadata = {
-  title: "Carte des pizzas — 8 recettes artisanales, format 38 cm",
-  description: "La nouvelle carte des pizzas Namas’Thés à Saint-Viance : 8 recettes au format 38 cm, ingrédients et prix de 10,90 € à 15,90 €. Carte à télécharger et commande par téléphone.",
+  title: "Carte des pizzas — 8 recettes artisanales, 3 tailles",
+  description: "La carte des pizzas Namas’Thés à Saint-Viance : 8 recettes de 9,90 € à 14,90 € en taille normale. Taille enfant −3 €, XL +3 €. Carte à télécharger et commande par téléphone.",
   alternates: { canonical: "/carte-des-pizzas" },
 };
 
@@ -18,12 +18,17 @@ export default function MenuPage() {
     name: "La carte des pizzas Namas’Thés",
     hasMenuSection: {
       "@type": "MenuSection",
-      name: `Pizzas ${pizzaDiameter} cm`,
+      name: "Pizzas artisanales — tailles enfant, normale et XL",
       hasMenuItem: pizzas.map((pizza) => ({
         "@type": "MenuItem",
         name: pizza.name,
         description: pizza.ingredients,
-        offers: { "@type": "Offer", price: pizza.price.toFixed(2), priceCurrency: "EUR" },
+        offers: pizzaSizes.map((size) => ({
+          "@type": "Offer",
+          name: `Taille ${size.name}`,
+          price: (pizza.price + size.priceAdjustment).toFixed(2),
+          priceCurrency: "EUR",
+        })),
       })),
     },
   };

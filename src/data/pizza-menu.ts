@@ -3,7 +3,7 @@
 import menu from "./pizzas.json";
 
 export const pizzas = menu.pizzas;
-export const pizzaDiameter = menu.diameter;
+export const pizzaSizes = menu.sizes;
 
 // Horaires existants du service : conservés sans modification.
 export const pizzaServiceHours = [
